@@ -27,6 +27,25 @@
 
 These values represent the original Vite + React starter page. Results may vary with the browser, machine, network, and test conditions.
 
+## Phase 0: Current portfolio audit (November 30, 2026)
+
+- **Branch:** `v0/phase-0-audit`
+- **Test URL:** `http://localhost:5173/`
+- **Test environment:** Lighthouse 13.6.0, mobile emulation, local Vite development server
+- **Production build:** `npm run build` — passed (Vite 8.3.4)
+- **Lint:** `npm run lint` — passed (ESLint)
+- **Performance:** 94
+- **Accessibility:** 94
+- **Best Practices:** 100
+- **SEO:** 91
+- **First Contentful Paint (FCP):** 0.6 s
+- **Largest Contentful Paint (LCP):** 0.6 s
+- **Total Blocking Time (TBT):** 280 ms
+- **Cumulative Layout Shift (CLS):** 0
+- **Speed Index:** 0.7 s
+
+These are local development-mode mobile-emulation results and should not be compared directly with the historical desktop starter results above. The mobile screenshot and raw Lighthouse report were captured outside the repository during this audit.
+
 ## Findings
 
 ### Accessibility

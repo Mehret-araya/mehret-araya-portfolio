@@ -247,7 +247,9 @@
 .contact-links a {
   color: #b0bbb3;
   text-decoration: none;
-  transition: color 0.2s ease, transform 0.2s ease;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .contact-links a:hover {

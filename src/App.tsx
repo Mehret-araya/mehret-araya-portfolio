@@ -1,4 +1,3 @@
-
 import './App.css'
 
 function App() {
@@ -24,9 +23,7 @@ function App() {
 
       <main>
         <section className="hero" id="home">
-          <p className="eyebrow">
-            SOFTWARE ENGINEERING STUDENT · DEVELOPER
-          </p>
+          <p className="eyebrow">SOFTWARE ENGINEERING STUDENT · DEVELOPER</p>
 
           <h1>
             I build software
@@ -61,9 +58,9 @@ function App() {
             I'm a third-year Software Engineering student at Addis Ababa
             University who enjoys building practical software to solve
             real-world problems. My interests include frontend engineering,
-            backend systems, and applied AI. Through projects such as AI
-            Farmer Assistant and AI Resume &amp; Interview Coach, I'm
-            developing my skills by turning ideas into useful digital products.
+            backend systems, and applied AI. Through projects such as AI Farmer
+            Assistant and AI Resume &amp; Interview Coach, I'm developing my
+            skills by turning ideas into useful digital products.
           </p>
         </section>
 
@@ -107,9 +104,7 @@ function App() {
                 An agriculture-focused application designed to help farmers
                 access crop information and AI-assisted guidance.
               </p>
-              <p className="project-tech">
-                React · Node.js · MongoDB · AI
-              </p>
+              <p className="project-tech">React · Node.js · MongoDB · AI</p>
             </article>
 
             <article className="project-card">
@@ -127,9 +122,7 @@ function App() {
                 An application in development for resume analysis, resume
                 improvement, and interview preparation.
               </p>
-              <p className="project-tech">
-                React · Node.js · MongoDB · AI
-              </p>
+              <p className="project-tech">React · Node.js · MongoDB · AI</p>
             </article>
           </div>
         </section>
@@ -144,8 +137,8 @@ function App() {
               <h3>Software Engineering Student</h3>
               <p>Addis Ababa University</p>
               <p>
-                Currently in my third year, developing my software
-                engineering skills through coursework and practical projects.
+                Currently in my third year, developing my software engineering
+                skills through coursework and practical projects.
               </p>
             </article>
 
@@ -154,8 +147,8 @@ function App() {
               <h3>Web Development Intern</h3>
               <p>SyntecxHub</p>
               <p>
-                Gained practical web development experience by working
-                on development projects during my internship.
+                Gained practical web development experience by working on
+                development projects during my internship.
               </p>
             </article>
 
